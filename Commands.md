@@ -21,4 +21,5 @@
 <li><b>/trigger model_tools</b> - Grants Player's list of tools for texturing.</li>
 <li><b>/trigger model_catalog</b> - Places a list of models in chat. Click [Craft] to have model block. Will require materials to have.</li>
 <li><b>/trigger model_give</b> - Shortcut command to grant players models by ID.</li>
+<li><b>Eraser Brush</b> - Removes model & gives it back to player in their inventory.</li>
 </ul>
