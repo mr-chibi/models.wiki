@@ -1,2 +1,2 @@
-### Releases
-* https://github.com/mr-chibi/models/releases
+### Quick Menu:
+* [Model Releases](https://github.com/mr-chibi/models/releases)
