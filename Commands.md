@@ -12,7 +12,7 @@
 <li><b>/trigger model_redo</b> - Redo.</li>
 <li><b>/trigger model_undo</b> - Undos Textures or Placement.</li>
 <li><b>/trigger model_remove</b> - Deletes model.</li>
-<li><b>/trigger model_schematic</b> - Saves "Model" texture on piece of paper and can be reused for said model and renamed on anvil for template.</li>
+<li><b>/trigger model_schematic</b> - Saves "Model" texture on piece of paper and can be reused for said model. Paper appears on model also can be renamed on anvil to give template a name.</li>
 </ul>
 
 ##  Models User Commands:
