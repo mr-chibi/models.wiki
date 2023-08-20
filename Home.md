@@ -12,6 +12,8 @@
 > What is template sharing? How can I access?
 * **Model Admins**, Can access creating model templates put them out display for users to buy them for use.
 
+###  Have any FAQs?
+> Please, visit our wiki and on side panel there's a bunch link with some information to help you!
 
 ###  Written in:
 > What languages were used to create datapack?
