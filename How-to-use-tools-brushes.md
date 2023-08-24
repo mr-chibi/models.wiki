@@ -1,7 +1,7 @@
-##  How to use Pallete Brushes?
+##  How to use Pallete Brushes? 🎨 
 > Place the block you want as your texture on your <b>"off hand"</b> and on your "main hand" hold the "<b>pallete brush</b>" and right click.
 
-##  How to use Schematic Brush?
+##  How to use Schematic Brush? 📘 
 > First, place your model down, edit the textures with brushes then do following below:
 <ul>
 <li>1. <b>/trigger model_schematic</b> - It will summon a schematic paper on the model</li>
@@ -9,7 +9,7 @@
 </ul>
 
 
-##  Models Brushes
+##  Models Brushes 🖌️ 
 > There's many different types of brushes they use <b>shortcut commands</b> to save player time.
 <ul>
 <li><b>Primary Brush Pallete</b> - Right clicking, will change models "layer 1" textures.</li>
