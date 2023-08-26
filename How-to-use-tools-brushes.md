@@ -1,6 +1,12 @@
 ##  How to use Pallete Brushes? 🎨 
 > Place the block you want as your texture on your <b>"off hand"</b> and on your "main hand" hold the "<b>pallete brush</b>" and right click.
 
+<p>Features below are for if you're changing textures and you haven't used <b>Eraser Brush</b>.</p>
+<ul>
+<li><b>Undo Pallete</b> - Right clicking, will undo first change that you textured.</li>
+<li><b>Redo Pallete</b> - Right clicking, will redo previous texture.</li>
+</ul>
+
 ##  How to use Schematic Brush? 📘 
 > First, place your model down, edit the textures with brushes then do following below:
 <ul>
