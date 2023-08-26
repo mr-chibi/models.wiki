@@ -16,6 +16,7 @@
 <li><b>Secondary Brush Pallete</b> - Right clicking, will change models "layer 2" textures.</li>
 <li><b>Triad Pallete Brush</b> - Right clicking, will change models "layer 3" textures.</li>
 <li><b>Load Schematic Brush</b> - Right clicking, will load in saved textures.</li>
+<li><b>Paste Brush</b> - Right clicking, load in saved schematic and paste in front of the Player.</li>
 <li><b>Sel Brush</b> - Right clicking, will stop current selection.</li>
 <li><b>Undo Brush</b> - Right clicking, will go back to previous texture/placement.</li>
 <li><b>Redo Brush</b> - Right clicking, will remove model, but save it's placement.</li>
