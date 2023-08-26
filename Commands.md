@@ -17,7 +17,7 @@
 <li><b>/trigger model_undo</b> - Undo Textures or placement.</li>
 <li><b>/trigger model_remove</b> - Deletes any model <b>"Player"</b> or <b>"Admin"</b> placed.</li>
 <li><b>/trigger model_schematic</b> - Saves "Model" texture on piece of paper and can be reused for said model. Paper appears on model also can be renamed on anvil to give template a name.</li>
-<li><b>/trigger model_copy</b> - Will copy closest schematic Player is near by.</li>
+<li><b>/trigger model_copy</b> - Will copy closest model Player is near by.</li>
 <li><b>/trigger model_paste</b> - Pastes the model the Player copied from <b>model_copy</b> command.</li>
 </ul>
 
