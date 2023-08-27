@@ -4,7 +4,6 @@
 
 <p>Example, below is a list of <b>Admin Commands</b>:</p>
 <ul>
-<li><b>/trigger model_brush_size</b> - By default set to <b>1</b>. Player's can adjust size between 1-5 and for painting textures & removing.</li>
 <li><b>/trigger model_tools</b> - Grants Player's list of tools for texturing, removing, undo, redo, etc.</li>
 <li><b>/trigger model_catalog</b> - Places a list of models in chat. Click [Give] to have model block.</li>
 <li><b>/trigger model_give</b> - Shortcut command to grant players models by ID.</li>
