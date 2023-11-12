@@ -22,7 +22,8 @@
 * **/trigger model_forge_scale_y set [value]** - Moves Y scale on model max cap will be "21" for each number it moves 0.05 block meters.
 * **/trigger model_forge_scale_z set [value]** - Moves Z scale on model max cap will be "21" for each number it moves 0.05 block meters.
 
-> Commands below are for **Forge Model Texturing Palletes**
+## Forge Model Texturing Palletes 🖌️
+> This sets Forge Model pallete, when Player, is editing it only edit that specific model for that texture.
 * **/trigger model_forge_pallete set 1** - Sets forge texture pallete to "Primary pallete".
 * **/trigger model_forge_pallete set 2** - Sets forge texture pallete to "Secondary pallete".
 * **/trigger model_forge_pallete set 3** - Sets forge texture pallete to "Triad pallete".
