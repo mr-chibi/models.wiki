@@ -12,7 +12,7 @@
 * **/trigger model_forge_layer_add** - Clones current object player editing and saves it duplicates it to edit next object.
 * **/trigger model_forge_layer_edit set [number]** - Selects Layer Player, wants to edit.
 
-## Forge Model Texturing Axis 🖌️
+## Forge Model Axis 🖌️
 > Commands below are for **Forge Model Axis**
 * **/trigger model_forge_axis_x set [value]** - Moves X axis on model max cap will be "21" for each number it moves 0.05 block meters.
 * **/trigger model_forge_axis_y set [value]** - Moves Y axis on model max cap will be "21" for each number it moves 0.05 block meters.
