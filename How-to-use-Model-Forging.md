@@ -2,6 +2,9 @@
 > First, in game type the following command: **/trigger model_forge_create**
 * Next Right click the **Forge Model** Spawn Egg on ground.
 
+## Forge Model Tool tips: 🖌️
+* If Player, used the command, **/trigger model_forge_layer_edit**. Then, is holding **"Model Forge Spawn Egg"** or **"Primary, Secondary, or Triad Brush"** custom GUI will show above their hotbar.
+
 ## Forge Model Commands: 💭
 > Commands below are for **Forge Model Layering**
 * **/trigger model_forge_layers** - Displays a GUI of what layers showing what block & command to get edit layer.
