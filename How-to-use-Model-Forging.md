@@ -27,6 +27,10 @@
 * **/trigger model_forge_pallete set 2** - Sets forge texture pallete to "Secondary pallete".
 * **/trigger model_forge_pallete set 3** - Sets forge texture pallete to "Triad pallete".
 
+## How to stop current selection? 🖌️
+> Commands below are for **Forge Model Selection**
+* **/trigger model_sel** - Removes current selected model player currently editing & hides GUI above hotbar.
+
 ## How to save Forge Model? 📦
 > Commands below are for **Forge Model Saving Model**
 * **/trigger model_forge_save** - Saves Model into a spawn egg for player to place.
