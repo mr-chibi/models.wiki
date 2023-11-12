@@ -6,17 +6,19 @@
 * If Player, used the command, **/trigger model_forge_layer_edit**. 
 * Then, is holding **"Model Forge Spawn Egg"** or **"Primary, Secondary, or Triad Brush"** custom GUI will show above their hotbar.
 
-## Forge Model Commands: 💭
+## Forge Model Layering: 💭
 > Commands below are for **Forge Model Layering**
 * **/trigger model_forge_layers** - Displays a GUI of what layers showing what block & command to get edit layer.
 * **/trigger model_forge_layer_add** - Clones current object player editing and saves it duplicates it to edit next object.
 * **/trigger model_forge_layer_edit set [number]** - Selects Layer Player, wants to edit.
 
+## Forge Model Texturing Axis 🖌️
 > Commands below are for **Forge Model Axis**
 * **/trigger model_forge_axis_x set [value]** - Moves X axis on model max cap will be "21" for each number it moves 0.05 block meters.
 * **/trigger model_forge_axis_y set [value]** - Moves Y axis on model max cap will be "21" for each number it moves 0.05 block meters.
 * **/trigger model_forge_axis_z set [value]** - Moves Z axis on model max cap will be "21" for each number it moves 0.05 block meters.
 
+## Forge Model Scaling 🖌️
 > Commands below are for **Forge Model Scale**
 * **/trigger model_forge_scale_x set [value]** - Moves X scale on model max cap will be "21" for each number it moves 0.05 block meters.
 * **/trigger model_forge_scale_y set [value]** - Moves Y scale on model max cap will be "21" for each number it moves 0.05 block meters.
@@ -28,7 +30,7 @@
 * **/trigger model_forge_pallete set 2** - Sets forge texture pallete to "Secondary pallete".
 * **/trigger model_forge_pallete set 3** - Sets forge texture pallete to "Triad pallete".
 
-## How to stop current selection? 🖌️
+## How to stop current selection? 💭
 > Commands below are for **Forge Model Selection**
 * **/trigger model_sel** - Removes current selected model player currently editing & hides GUI above hotbar.
 
