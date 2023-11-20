@@ -34,6 +34,11 @@
 > Commands below are for **Forge Model Selection**
 * **/trigger model_sel** - Removes current selected model player currently editing & hides GUI above hotbar.
 
+## Copying & Pasting 📦
+> Commands below are for **Forge Model Saving Model**
+* **/trigger model_copy** - Will copy all the layers from model in game and display in chat.
+* **/trigger model_paste** - Will paste all the layers from model in game and display in chat.
+
 ## How to save Forge Model? 📦
 > Commands below are for **Forge Model Saving Model**
 * **/trigger model_forge_save** - Saves Model into a spawn egg for player to place.
