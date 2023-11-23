@@ -36,8 +36,8 @@
 
 ## Copying & Pasting 📦
 > Rendering for coping and pasting takes 0.5 milliseconds less than "1" second in ticks.
-* **/trigger model_copy** - Will copy all the layers from model in game and display in chat.
-* **/trigger model_paste** - Will paste all the layers from model in game and display in chat.
+* **/trigger model_copy** - Will copy all the layers from model in game and display in chat to copy the render.
+* **Paste Brush** - Will paste all the layers from forge model in game and display in chat to render in.
 
 ## How to save Forge Model? 📦
 > Commands below are for **Forge Model Saving Model**
