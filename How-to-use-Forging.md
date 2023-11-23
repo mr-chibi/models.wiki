@@ -7,22 +7,22 @@
 * Then, is holding **"Forge Model Spawn Egg"** or **"Primary, Secondary, or Triad Brush"** custom GUI will show above their hotbar.
 
 ## Forge Layering: 💭
-> Commands below are for **Forge Model Layering**
+> Commands below are for **Forge Layering**
 * **/trigger forge_layers** - Displays a GUI of what layers showing what block & command to get edit layer.
 * **/trigger forge_add_layer** - Clones current object player editing and saves it duplicates it to edit next object.
 * **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit.
 
 ## Forge Model Axis 🖌️
-> Commands below are for **Forge Model Axis**
+> Commands below are for **Forge Axis**
 * **/trigger forge_axis_x set [value]** - Moves X axis on model max cap will be "21" for each number it moves 0.05 block meters.
-* **/trigger forge_axis_y set [value]** - Moves Y axis on model max cap will be "21" for each number it moves 0.05 block meters.
+* **/trigger forge_axis_y set [value]** - Moves Y axis on model max cap will be "61" for each number it moves 0.05 block meters.
 * **/trigger forge_axis_z set [value]** - Moves Z axis on model max cap will be "21" for each number it moves 0.05 block meters.
 
 ## Forge Scaling 🖌️
-> Commands below are for **Forge Model Scale**
-* **/trigger forge_scale_x set [value]** - Moves X scale on model max cap will be "21" for each number it moves 0.05 block meters.
-* **/trigger forge_scale_y set [value]** - Moves Y scale on model max cap will be "21" for each number it moves 0.05 block meters.
-* **/trigger forge_scale_z set [value]** - Moves Z scale on model max cap will be "21" for each number it moves 0.05 block meters.
+> Commands below are for **Forge Scale**
+* **/trigger forge_scale_x set [value]** - Moves X scale on model max cap will be "61" for each number it moves 0.05 block meters.
+* **/trigger forge_scale_y set [value]** - Moves Y scale on model max cap will be "61" for each number it moves 0.05 block meters.
+* **/trigger forge_scale_z set [value]** - Moves Z scale on model max cap will be "61" for each number it moves 0.05 block meters.
 
 ## Forge Texturing Palletes 🖌️
 > This sets Forge Model pallete, when Player, is editing it only edit that specific model for that texture.
@@ -41,4 +41,4 @@
 
 ## How to save Forge Model? 📦
 > Commands below are for **Forge Model Saving Model**
-* **/trigger model_forge_save** - Saves Model into a spawn egg for player to place.
+* **/trigger forge_save** - Saves Model into a spawn egg for player to place.
