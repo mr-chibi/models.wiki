@@ -14,15 +14,15 @@
 
 ## Forge Model Axis 🖌️
 > Commands below are for **Forge Axis**
-* **/trigger forge_axis_x set [value]** - Moves X axis on model max cap will be "21" for each number it moves 0.05 block meters.
-* **/trigger forge_axis_y set [value]** - Moves Y axis on model max cap will be "61" for each number it moves 0.05 block meters.
-* **/trigger forge_axis_z set [value]** - Moves Z axis on model max cap will be "21" for each number it moves 0.05 block meters.
+* **/trigger forge_axis_x set [value]** - Moves X axis on model max cap will be "21" (1 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_axis_y set [value]** - Moves Y axis on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_axis_z set [value]** - Moves Z axis on model max cap will be "21" (1 Blocks) for each number it moves 0.05 block meters.
 
 ## Forge Scaling 🖌️
 > Commands below are for **Forge Scale**
-* **/trigger forge_scale_x set [value]** - Moves X scale on model max cap will be "61" for each number it moves 0.05 block meters.
-* **/trigger forge_scale_y set [value]** - Moves Y scale on model max cap will be "61" for each number it moves 0.05 block meters.
-* **/trigger forge_scale_z set [value]** - Moves Z scale on model max cap will be "61" for each number it moves 0.05 block meters.
+* **/trigger forge_scale_x set [value]** - Moves X scale on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_scale_y set [value]** - Moves Y scale on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_scale_z set [value]** - Moves Z scale on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
 
 ## Forge Texturing Palletes 🖌️
 > This sets Forge Model pallete, when Player, is editing it only edit that specific model for that texture.
