@@ -1,5 +1,5 @@
 ## Forging Information
-* **Public Users**, can't place model spawn eggs, because the tool is purpose is for **Forge Admins**. It will spawn nothing due to player, lacking permissions.
+* **Public Users**, can't place model spawn eggs, because the tool is purpose is for **Model Admins**. It will spawn nothing due to player, lacking permissions.
 
 ## Creating a Forge Model 🖌️
 > First, in game type the following command: **/trigger forge_create**
