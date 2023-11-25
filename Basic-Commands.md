@@ -15,3 +15,6 @@
 <li><b>/trigger model_remove</b> - Deletes any model <b>"Player"</b> or <b>"Admin"</b> placed.</li>
 <li><b>/trigger model_schematic</b> - Saves "Model" texture on piece of paper and can be reused for said model. Paper appears on model also can be renamed on anvil to give template a name.</li>
 </ul>
+
+##  Sharing your creations: 📦
+> Using minecrafts **save hotbar** keybinds you can save and transfer them to other servers and place them in shulker boxes.
