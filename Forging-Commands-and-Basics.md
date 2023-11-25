@@ -10,7 +10,7 @@
 > Commands below are for **Forge Layering**
 * **/trigger forge_layers** - Displays a GUI of what layers showing what block & command to get edit layer.
 * **/trigger forge_add_layer** - Clones current object player editing and saves it duplicates it to edit next object.
-* **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit.
+* **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit while in creation mode.
 
 ## Forge Model Axis 🖌️
 > Commands below are for **Forge Axis**
