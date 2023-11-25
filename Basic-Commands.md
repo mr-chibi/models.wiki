@@ -4,7 +4,7 @@
 
 <p>Example, below is a list of <b>Admin Commands</b>:</p>
 <ul>
-<li><b>/trigger model_tools</b> - Grants Player's list of tools for texturing, removing, undo, redo, etc.</li>
+<li><b>/trigger model_tools</b> - Grants Player's list of tools for texturing, removing, palleting, etc.</li>
 </ul>
 
 ##  Models Admin Brush/Editing Commands: 🖌️ 
