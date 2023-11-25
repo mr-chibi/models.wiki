@@ -17,6 +17,9 @@
 > What is template sharing? How can I access?
 * **Model Admins**, Can access creating model templates and share with other admins to share their designs.
 
+### Sharing your creations: 📦
+> Using minecrafts save hotbar keybinds you can save and transfer them to other servers and place them in shulker boxes.
+
 ###  Have any FAQs? ❓ 
 > Please visit our wiki, on the side panel there are a bunch of links with some additonal information!
 
