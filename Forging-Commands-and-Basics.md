@@ -12,6 +12,12 @@
 * **/trigger forge_add_layer** - Clones current object player editing and saves it duplicates it to edit next object.
 * **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit while in creation mode.
 
+## Forge Layers, By Define Pallete Type: 💭
+> When Player is holding either "**primary**", "**secondary**" or "**triad**" brush and does following below.
+* **/trigger forge_axis_x set [value]** - Will move all layers on "**x axis**".
+* **/trigger forge_axis_y set [value]** - Will move all layers on "**y axis**".
+* **/trigger forge_axis_z set [value]** - Will move all layers on "**z axis**".
+
 ## Forge Model Axis 🖌️
 > Commands below are for **Forge Axis**
 * **/trigger forge_axis_x set [value]** - Moves X axis on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
