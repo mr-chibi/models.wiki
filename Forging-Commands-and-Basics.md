@@ -30,6 +30,17 @@
 * **/trigger forge_pallete set 2** - Sets forge texture pallete to "Secondary pallete".
 * **/trigger forge_pallete set 3** - Sets forge texture pallete to "Triad pallete".
 
+## Forge Rotation 🖌️
+> Rotates Entire model (N,E,S,W)
+* **/trigger forge_rotate set 1** - Sets Rotation North.
+* **/trigger forge_rotate set 2** - Sets Rotation East.
+* **/trigger forge_rotate set 3** - Sets Rotation South.
+* **/trigger forge_rotate set 4** - Sets Rotation West.
+
+## Forge Model Angle 🖌️
+> Commands below are for **Forge Angle**
+* **/trigger forge_angle [value]** - Moves angle on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+
 ## How to stop current selection? 💭
 > Commands below are for **Forge Model Selection**
 * **/trigger model_sel** - Removes current selected model player currently editing & hides GUI above hotbar.
