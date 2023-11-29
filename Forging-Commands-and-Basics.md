@@ -12,7 +12,7 @@
 * **/trigger forge_add_layer** - Clones current object player editing and saves it duplicates it to edit next object.
 * **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit while in creation mode.
 
-## Forge Layers, By Define Pallete Type: 💭
+## Forge Layers, Move All Layers By Pallete Type: 💭
 > When Player is holding either "**primary**", "**secondary**" or "**triad**" brush and does following below.
 * **/trigger forge_axis_x set [value]** - Will move all layers on "**x axis**".
 * **/trigger forge_axis_y set [value]** - Will move all layers on "**y axis**".
