@@ -47,6 +47,12 @@
 - **/trigger forge_angle_y set [value]** rotates angles on **axis y** max value **360**.
 - **/trigger forge_angle_z set [value]** rotates angles on **axis z** max value **360**.
 
+## Forge Model Align🖌️
+> New Align tool allows players, easier way of align objects by matching their values.
+- **/trigger forge_align_x** sets values **axis z** to match **axis x**.
+- **/trigger forge_align_y**  sets values **axis x,z** to match **axis y**.
+- **/trigger forge_align_z**  sets values **axis x** to match **axis z**.
+
 ## How to stop current selection? 💭
 > Commands below are for **Forge Model Selection**
 * **/trigger model_sel** - Removes current selected model player currently editing & hides GUI above hotbar.
