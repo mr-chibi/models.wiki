@@ -1,6 +1,6 @@
 ## Models Compatible with worldedit: 🖌️
-* Copy command: //copy -e
-* Paste Command: //paste -ea
+* Copy command: **//copy -e**
+* Paste Command: **//paste -ea**
 
 ## Creating a Forge Model 🖌️
 > First, in game type the following command: **/trigger forge_create**
