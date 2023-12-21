@@ -24,9 +24,9 @@
 
 ## Forge Model Axis 🖌️
 > Commands below are for **Forge Axis**
-* **/trigger forge_axis_x set [value]** - Moves X axis on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
-* **/trigger forge_axis_y set [value]** - Moves Y axis on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
-* **/trigger forge_axis_z set [value]** - Moves Z axis on model max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_axis_x set [value]** - Moves X axis on model, min is "-20" & max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_axis_y set [value]** - Moves Y axis on model, min is "-20" & max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
+* **/trigger forge_axis_z set [value]** - Moves Z axis on model, min is "-20" & max cap will be "61" (3 Blocks) for each number it moves 0.05 block meters.
 
 ## Forge Scaling 🖌️
 > Commands below are for **Forge Scale**
@@ -47,9 +47,9 @@
 
 ## Forge Model Angle 🖌️
 > New Angle tool which allows players, to specify what angle they want model to be. 
-- **/trigger forge_angle_x set [value]** rotates angles on **axis x** max value **360**.
-- **/trigger forge_angle_y set [value]** rotates angles on **axis y** max value **360**.
-- **/trigger forge_angle_z set [value]** rotates angles on **axis z** max value **360**.
+- **/trigger forge_angle_x set [value]** rotates angles on **axis x** min is "-20" & max value **61**.
+- **/trigger forge_angle_y set [value]** rotates angles on **axis y** min is "-20" & max value **61**.
+- **/trigger forge_angle_z set [value]** rotates angles on **axis z** min is "-20" & max value **61**.
 
 ## Forge Model Align🖌️
 > New Align tool allows players, easier way of align objects by matching their values.
