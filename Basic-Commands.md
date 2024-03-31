@@ -13,5 +13,5 @@
 <li><b>/trigger model_copy</b> - Will copy closest model Player is near by.</li>
 <li><b>/trigger model_paste</b> - Pastes the model the Player copied from <b>model_copy</b> command.</li>
 <li><b>/trigger model_schematic</b> - Saves "Model" texture on piece of paper and can be reused for said model. Paper appears on model also can be renamed on anvil to give template a name.</li>
-<li><b>/trigger model_ui</b> - Places a chest with "ui". Players, can "<b>Shift Click</b>" to toggle pages.</li>
+<li><b>/trigger model_ui</b> - Gives Player toggling command inventory full of shulkers with custom models by category.</li>
 </ul>
