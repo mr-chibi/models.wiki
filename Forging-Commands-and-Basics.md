@@ -6,6 +6,10 @@
 > First, in game type the following command: **/trigger forge_create**
 * Next Right click the **Forge Model** Spawn Egg on ground.
 
+## How update my old models into "NEW"? 📦
+> Commands below are for **Forge Model Updating to Lastest version.**
+* **/trigger forge_update** - Player, holds old model spawn egg on their selected hand and game does rest provides them with new egg w/ all updated code for performance, speed, and nbt fixes. 
+
 ## Forge Tool tips: 🖌️
 * If Player, used the command, **/trigger forge_edit_layer**. 
 * Then, is holding **"Forge Model Spawn Egg"** or **"Primary, Secondary, or Triad Brush"** custom GUI will show above their hotbar.
