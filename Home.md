@@ -10,7 +10,7 @@
 ###  What's Model Admin? 🖌️ 
 > It's a feature for server operators can grant "Players" with more editing tools.
 
-* **Commands**, such as, Selection, Remove, Schematic, Copy, & Paste.
+* **Commands**, such as, Selection, Remove, Copy, & Paste.
 * **Schematic**, Are pieces of paper that have saved NBT data of textures on models for specific models.
 
 ### Sharing your creations: 🎁 
