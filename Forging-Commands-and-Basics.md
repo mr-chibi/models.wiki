@@ -72,4 +72,9 @@
 
 ## How to save Forge Model? 📦
 > Commands below are for **Forge Model Saving Model**
-* **/trigger forge_save** - Saves Model into a spawn egg for player to place.
+
+1. When you finish making your model, ensure you add the final layer using the following command, **/trigger forge_add_layer**.
+2. Next, **/trigger model_sel** this will stop allowing to add layers into model.
+3. Next, type following command, "**/trigger forge_layers**" It will display list of layers player can edit.
+4. Next, with command, "**/trigger forge_edit_layer set [layer]**" Players, can edit layer one at time and define palletes, scale, axis and more.
+5. Finally, **/trigger forge_save** - Saves Model into a spawn egg.
