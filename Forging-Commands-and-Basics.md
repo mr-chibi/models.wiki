@@ -14,10 +14,17 @@
 * If Player, used the command, **/trigger forge_edit_layer**. 
 * Then, is holding **"Forge Model Spawn Egg"** or **"Primary, Secondary, or Triad Brush"** custom GUI will show above their hotbar.
 
-## Forge Layering: 💭
-> Commands below are for **Forge Layering**
-* **/trigger forge_layers** - Displays a GUI of what layers showing what block & command to get edit layer.
+## Forge Layers: 📦
+> Commands below are for **Forge Layers** displaying by pallete types:
+* **/trigger forge_layers set 1** - Defines layers by type, example "**1**" being "**None Pallete**". 
+* **/trigger forge_layers set 2** - Defines layers by type, example "**2**" being "**Primary Pallete**". 
+* **/trigger forge_layers set 3** - Defines layers by type, example "**3**" being "**Secondary Pallete**". 
+* **/trigger forge_layers set 4** - Defines layers by type, example "**4**" being "**Triad Pallete**". 
+
+## Forge Add Layer: 💭
 * **/trigger forge_add_layer** - Clones current object player editing and saves it duplicates it to edit next object.
+
+## Forge Edit Layer: 💭
 * **/trigger forge_edit_layer set [layer]** - Selects Layer Player, wants to edit while in creation mode.
 
 ## Forge Layers, Move All Layers By Pallete Type: 💭
@@ -40,9 +47,10 @@
 
 ## Forge Texturing Palletes 🖌️
 > This sets Forge Model pallete, when Player, is editing it only edit that specific model for that texture.
-* **/trigger forge_pallete set 1** - Sets forge texture pallete to "Primary pallete".
-* **/trigger forge_pallete set 2** - Sets forge texture pallete to "Secondary pallete".
-* **/trigger forge_pallete set 3** - Sets forge texture pallete to "Triad pallete".
+* **/trigger forge_pallete set 1** - Sets forge texture pallete to "**None**".
+* **/trigger forge_pallete set 2** - Sets forge texture pallete to "**Primary pallete**".
+* **/trigger forge_pallete set 3** - Sets forge texture pallete to "**Secondary pallete**".
+* **/trigger forge_pallete set 4** - Sets forge texture pallete to "**Triad pallete**".
 
 ## Forge Rotation 🖌️
 > Rotation tool where player, can modify and specifically put model at any rotation.
