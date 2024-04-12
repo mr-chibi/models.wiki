@@ -16,7 +16,7 @@
 
 ## Forge Layers: 📦
 > Commands below are for **Forge Layers** displaying by pallete types:
-* **/trigger forge_layers set 1** - Defines layers by type, example "**1**" being "**None Pallete**". 
+* **/trigger forge_layers set 1** - Defines layers by type, example "**1**" being "**None**". 
 * **/trigger forge_layers set 2** - Defines layers by type, example "**2**" being "**Primary Pallete**". 
 * **/trigger forge_layers set 3** - Defines layers by type, example "**3**" being "**Secondary Pallete**". 
 * **/trigger forge_layers set 4** - Defines layers by type, example "**4**" being "**Triad Pallete**". 
