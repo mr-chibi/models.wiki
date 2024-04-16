@@ -53,7 +53,7 @@
 * **/trigger forge_pallete set 4** - Sets forge texture pallete to "**Triad pallete**".
 
 ## Forge Rotation 🖌️
-> Rotation tool where player, can modify and specifically put model at any rotation.
+> Command no, longer rotates whole objects it now functions into forge creation tool.
 - **/trigger forge_rotate set [value]** rotates angles on **axis y** max value **360**.
 - **/trigger forge_rotate_x set [value]** rotates angles on **axis x** max value **360**.
 
